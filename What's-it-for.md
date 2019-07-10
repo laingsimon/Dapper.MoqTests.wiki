@@ -9,4 +9,4 @@ Sometimes you need to ensure you make your database calls with correct inputs gi
 Use case 3.
 Sometimes you have repositories that are out of your control but you want to ensure they work correctly.
 
-**Dapper.MoqTests** solves these problems with the ability to inject a mock of the database connection which can then be setup, or verified or both as required.
+**Dapper.MoqTests** solves these problems with the ability to inject a mock of the database connection which can have _Dapper_ calls **Setup**, or **Verified** or both as required.
