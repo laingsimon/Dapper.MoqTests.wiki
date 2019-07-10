@@ -1,3 +1,5 @@
+Simply put, mocking and verifying calls to _Dapper_ data access methods with _Moq_.
+
 Whilst it may not be the best pattern or implementation, there are occasions where repositories need to do a bit more than just calling SQL.
 
 Use case 1.
