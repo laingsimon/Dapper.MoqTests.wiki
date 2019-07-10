@@ -4,7 +4,7 @@ Normally you'd mock a `IDbConnection` and `Setup`, `Verify` or both against that
 
 _Dapper_ does leverage the standard .net DAO types for database access however. So invoking `Query()` at some point will call `DbCommand.ExecuteReader()`. Dapper effectively is a set of (very good and efficient) helper methods over `DbCommand`, etc. That's an over simplification, but not incorrect for the area of _Dapper_ this library is interested in.
 
-### Connecting the dots
+#### Connecting the dots
 **Dapper.MoqTests** effectively reverse engineers the `DbCommand` calls to what has been invoked in the _Dapper_ the extension method. 
 
 So to summarise, your production code calls _Dapper_ methods on the `MockDbConnection`. _Dapper_ does it's normal thing, but on a `MockDbCommand`, as if it was a specialised command type. This command then finds the appropriate _Dapper_ method that would have been used to invoke it, that's the reverse engineering - and clever - bit.
