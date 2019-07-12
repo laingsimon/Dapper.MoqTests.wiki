@@ -15,6 +15,6 @@ The next step is to allow for the _Dapper_ extension method call to be intercept
 So as long as the implementations match the _Dapper_ extension method, everything will work fine.
 
 ### Difficulties with the approach
-This approach is lossy however, it can be possible to loose information along the way, such as the generic type argument provided to `QueryAsync()`, or even whether `QuerySingle()` or `QuerySingleOrDefault()` was used. 
+This approach is lossy however, it can be possible to loose information along the way, such as the generic type argument provided to `QueryAsync()`.
 
 These are being investigated as they're identified.
