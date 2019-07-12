@@ -7,7 +7,7 @@ _Dapper_ does leverage the standard .net DAO types for database access however. 
 #### Connecting the dots
 **Dapper.MoqTests** effectively reverse engineers the `DbCommand` calls to what has been invoked in the _Dapper_ the extension method. 
 
-So to summarise, your production code calls _Dapper_ methods on the `MockDbConnection`. _Dapper_ does it's normal thing, but on a `MockDbCommand`, as if it was a specialised command type. This command then finds the appropriate _Dapper_ method that would have been used to invoke it, that's the reverse engineering - and clever - bit.
+So to summarise, your production code calls _Dapper_ methods on the `MockDbConnection`. _Dapper_ does it's normal thing, but on a `MockDbCommand`, as if it was a specialised command type. This command then finds the appropriate _Dapper_ method that would have been used to invoke it, that's the reverse engineering bit.
 
 #### How does _Moq_ know about the calls?
 The next step is to allow for the _Dapper_ extension method call to be intercepted by _Moq_. We cannot call the extension method as this won't be monitored by _Moq_. So we've implemented 'mirrors' of the Dapper extension methods on the `IMockDatabase` type, which is a _Moq_'d instance under the `MockDbConnection`. The `MockDbCommand` can then call the appropriate instance method, such as `QueryAsync()`, and it will be seen/intercepted as appropriate by _Moq_. Even though these are defined as extension methods, .net will always prefer the implementation on the type rather than the extension method equivalent.
