@@ -9,6 +9,6 @@ All the power, and familiar syntax of Moq.
 - `QuerySingle<T>` & `QuerySingleAsync<T>`
 
 ### Properties
-- SQL (whitespace tolerant)
+- SQL (case insensitive, ignores empty lines & leading/trailing white-space)
 - Parameters
 - Transaction
