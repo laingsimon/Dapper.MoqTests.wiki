@@ -4,11 +4,11 @@ No need to setup a Dapper call (no data will be returned from the call, but it w
 All the power, and familiar syntax of Moq.
 
 ### Methods
-- Execute & ExecuteAsync
-- Query<T> & QueryAsync<T>
-- QuerySingle<T> & QuerySingleAsync<T>
+- `Execute` & `ExecuteAsync`
+- `Query<T>` & `QueryAsync<T>`
+- `QuerySingle<T>` & `QuerySingleAsync<T>`
 
 ### Properties
-- SQL 
+- SQL (whitespace tolerant)
 - Parameters
 - Transaction
