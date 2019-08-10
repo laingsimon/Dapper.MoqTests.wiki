@@ -27,7 +27,7 @@ conn.Query<Car>("select * from vehicles where id = @id", new { id = 1});
 conn.Query<Truck>("select * from vehicles where id = @id", new { id = 1});
 ```
 
-Set `Dapper.MoqTests.Settings.ResetDapperCachePerCommand` to `true` to solve this. Note this is not thread safe, there is no other known solution to this circumstance at present.
+Set `Settings.Default.ResetDapperCachePerCommand` to `true` to solve this. Note this is not thread safe, there is no other known solution to this circumstance at present. This setting can be defined statically via `Settings.Default` or supplied via an instance of the `Settings` provided to the `MockDbConnection`
 
 #### 1.2 Buffered query argument isn't respected
 
