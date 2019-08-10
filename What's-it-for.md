@@ -1,6 +1,6 @@
 Simply put, mocking and verifying calls to _Dapper_ data access methods with _Moq_.
 
-Whilst it may not be the best approach, there are occasions where repositories need to do a bit more than simple interaction with a database.
+Whilst it may not be [the best approach](Best practice), there are occasions where repositories need to do a bit more than simple interaction with a database.
 
 Use case 1.
 Sometimes you need to affect multiple database entities based on one action, e.g. audits around a delete. And you want these to be atomic, therefore a database transaction may be involved.
