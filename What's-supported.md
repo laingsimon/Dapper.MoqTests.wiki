@@ -31,6 +31,15 @@ Set `Dapper.MoqTests.Settings.ResetDapperCachePerCommand` to `true` to solve thi
 
 #### 1.2 Buffered query argument isn't respected
 
-The buffered argument to non-Async Query et.al. will not be set correctly when called via the library.
+The `buffered` argument to non-Async `Query` et.al. will not be set correctly when called via the library.
 
-Currently there is no known way to maintain this value when executing the command. There is an issue to resolve this it possible.
+Currently there is no known way to maintain this value when executing the command. There is an issue to resolve this if possible.
+
+#### 1.3 Some argument values aren't correlated
+Like with the `buffered` argument, the following arguments aren't currently set correctly, therefore cannot be accurately asserted
+
+- `map`
+- `types`
+- `splitOn`
+
+Issues exist to resolve these where possible, but currently there is no solution except to not expect/verify these values, i.e use `It.IsAny<>()` for now.
