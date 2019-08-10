@@ -7,6 +7,9 @@ All the power, and familiar syntax of Moq.
 - `Execute` & `ExecuteAsync`
 - `Query<T>` & `QueryAsync<T>`
 - `QuerySingle<T>` & `QuerySingleAsync<T>`
+- `QuerySingleOrDefault<T>` & `QuerySingleOrDefaultAsync<T>`
+- `QueryFirst<T>` & `QueryFirstAsync<T>`
+- `QueryFirstOrDefault<T>` & `QueryFirstOrDefaultAsync<T>`
 
 ### Properties
 - SQL (case insensitive, ignores empty lines & leading/trailing white-space)
