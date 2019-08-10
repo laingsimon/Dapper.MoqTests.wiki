@@ -43,3 +43,6 @@ Like with the `buffered` argument, the following arguments aren't currently set 
 - `splitOn`
 
 Issues exist to resolve these where possible, but currently there is no solution except to not expect/verify these values, i.e use `It.IsAny<>()` for now.
+
+#### 1.4 Execute scalar isn't supported
+There is a Dapper method for `ExecuteScalar` but it isn't currently supported. There is an issue to support this, and other remaining Dapper methods.
