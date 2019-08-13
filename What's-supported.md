@@ -10,6 +10,8 @@ All the power, and familiar syntax of Moq.
 - `QuerySingleOrDefault<T>` & `QuerySingleOrDefaultAsync<T>`
 - `QueryFirst<T>` & `QueryFirstAsync<T>`
 - `QueryFirstOrDefault<T>` & `QueryFirstOrDefaultAsync<T>`
+- `ExecuteScalar` and `ExecuteScalarAsync` (from version 1.9.0)
+  - typed versions of these methods (e.g. `ExecuteScalar<T>`) are not supported currently, see issue #19
 
 ### Properties
 - SQL (case insensitive, ignores empty lines & leading/trailing white-space)
