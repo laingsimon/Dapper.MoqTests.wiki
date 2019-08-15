@@ -6,8 +6,8 @@ Continuous integration is setup to increment the patch number for every build. E
 
 The - manual - publication process is as follows
 1. Review all changes since the last release
-  - this is to ensure the quality of the codebase and to ensure no security issues are present
-2. Increase the minor or major version number manually, and reset the patch number to 0
-3. Rebuild the package to get a x.y.0 version number
-  - a git tag should be created in the repository with the version number
-3. Trigger the deployment of the package to nuget.org
+   - this is to ensure the quality of the codebase and to ensure no security issues are present
+1. Increase the minor or major version number manually, and reset the patch number to 0
+1. Rebuild the package to get a x.y.0 version number
+   - a git tag should be created in the repository with the version number
+1. Trigger the deployment of the package to nuget.org
