@@ -31,7 +31,7 @@ conn.Query<Truck>("select * from vehicles where id = @id", new { id = 1});
 Set `Settings.Default.ResetDapperCachePerCommand` to `true` to solve this. Note this is not thread safe, there is no other known solution to this circumstance at present. This setting can be defined statically via `Settings.Default` or supplied via an instance of the `Settings` provided to the `MockDbConnection`
 
 #### 1.2 Some argument values aren't correlated
-The following arguments aren't currently set correctly, therefore cannot be accurately asserted:
+The following arguments cannot currently be reverse engineered therefore cannot be accurately asserted:
 
 - `buffered`
 - `map`
