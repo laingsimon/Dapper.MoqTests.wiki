@@ -30,15 +30,10 @@ conn.Query<Truck>("select * from vehicles where id = @id", new { id = 1});
 
 Set `Settings.Default.ResetDapperCachePerCommand` to `true` to solve this. Note this is not thread safe, there is no other known solution to this circumstance at present. This setting can be defined statically via `Settings.Default` or supplied via an instance of the `Settings` provided to the `MockDbConnection`
 
-#### 1.2 Buffered query argument isn't available
-
-The `buffered` argument to non-Async `Query` et.al. will not be set correctly when called via the library.
-
-Currently there is no known way to maintain this value when executing the command. There is an issue to resolve this if possible.
-
-#### 1.3 Some argument values aren't correlated
+#### 1.2 Some argument values aren't correlated
 Like with the `buffered` argument, the following arguments aren't currently set correctly, therefore cannot be accurately asserted:
 
+- `buffered`
 - `map`
 - `types`
 - `splitOn`
