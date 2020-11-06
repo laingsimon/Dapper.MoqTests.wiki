@@ -24,4 +24,4 @@ Where dapper parameters cannot be resolved, these settings will be used to fill 
 ### `PreferCommandDefinitions`
 Reverse engineering dapper calls from command invocations can result in ambiguous dapper method calls, where one can be for an overload which takes a CommandDefinition and one which doesn't. This setting allows control over which overload should be preferred.
 
-By default CommandDefinition overloads are not preferred.
+By default CommandDefinition overloads are unfavoured.
